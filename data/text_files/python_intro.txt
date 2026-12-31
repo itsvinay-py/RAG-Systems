@@ -1,0 +1,6 @@
+
+        Python is an interpreted, dynamically typed language that uses indentation instead of braces to define code blocks. ⁠
+
+        Syntax: Comments start with #; strings use single or double quotes; no semicolons required at line ends.
+        Core types: Integers, floats, strings, lists, tuples, dictionaries, and sets — type declarations are not needed. ⁠
+        Code blocks: Indentation (4 spaces per PEP 8) defines scope; un-indenting ends a block. ⁠
